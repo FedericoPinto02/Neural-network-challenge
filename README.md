@@ -1,4 +1,5 @@
-# AN2DL Challenges - MSc Computer Science @ Polimi
+# AN2DL Challenges - MSc HPC
+
 
 This repository contains the solutions developed by my team for the *Artificial Neural Networks and Deep Learning* course challenges.
 
@@ -24,7 +25,7 @@ This repository contains the solutions developed by my team for the *Artificial 
 * **Inference:** Weighted ensemble of the three best-performing folds from the stratified K-Fold.
 ---
 
-## 👥 Team (iFormaggini)
+## 👥 Team 
 * Federico Pinto 
 * Mattia Gotti
 * Michele Milani
